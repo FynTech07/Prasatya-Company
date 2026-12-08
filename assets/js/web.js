@@ -1,6 +1,6 @@
 const WA = "https://wa.me/qr/6GUMD3YS7WLMJ1";
 const pages = [
-["index.html", "Home"], ["about.html", "About"], ["skills.html", "Skills"],
+["index.html", "Home"], ["about.html", "About"], ["skills.html", "Hoby and Skills"],
 ["journey.html", "Journey"], ["experience.html", "Experience"], ["contact.html", "Contact"]
 ];
 const current = location.pathname.split("/").pop() || "index.html";
